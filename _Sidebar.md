@@ -3,4 +3,4 @@ General
 
 - [Links](https://github.com/kindanon/temi-research/wiki#links)
 
-- [Links](/wiki#links)
+- [Links](#links)
